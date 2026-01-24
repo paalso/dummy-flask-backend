@@ -6,6 +6,9 @@ requires-python = ">=3.9"
 dependencies = [
     "flask>=3.0.0",
     "python-dotenv>=1.0.0",
+    "flask-sqlalchemy>=3.1.0",
+    "psycopg2-binary>=2.9.0",
+    "flask-migrate>=4.0.0",
 ]
 
 [project.optional-dependencies]
